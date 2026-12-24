@@ -15,6 +15,7 @@ Sou desenvolvedor focado no ecossistema **.NET**, construindo APIs RESTful e apl
 * **Banco de Dados & Persistência:** Modelagem relacional com **Entity Framework Core** e **Dapper**, trabalhando com **MySQL** (inclusive em Docker), **SQLite** local e **SQL Server**.
 * **Observabilidade & Documentos:** Logs estruturados locais e em console com **Serilog** (`ILogger<T>`) e geração de relatórios em PDF com **QuestPDF**.
 * **Testes Automatizados:** Testes de unidade e integração usando **xUnit**, **Moq**, **Bogus** e **Shouldly**.
+* **Desenvolvimento Assistido por IA:** Uso de IA e engenharia de prompt no fluxo diário para acelerar tarefas repetitivas, revisões e documentação, mantendo o controle arquitetural do código. Atualmente estudando **RAG** (*Retrieval-Augmented Generation*), **MCP** (*Model Context Protocol*) e integrações de IA aplicadas ao ecossistema .NET.
 
 ---
 
@@ -39,6 +40,7 @@ Sistema desenvolvido para automatizar o acervo, cadastro de leitores, empréstim
 | **Dados & Relatórios** | ![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![Dapper](https://img.shields.io/badge/Dapper-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white) |
 | **Qualidade & Observabilidade** | ![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![Shouldly](https://img.shields.io/badge/Shouldly-239120?style=for-the-badge) ![FluentValidation](https://img.shields.io/badge/FluentValidation-00599C?style=for-the-badge) ![Serilog](https://img.shields.io/badge/Serilog-222222?style=for-the-badge) |
 | **Ferramentas & Infra** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Inno Setup](https://img.shields.io/badge/Inno_Setup-2C3E50?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white) |
+| **IA (Em estudo & Fluxo)** | ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-412991?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-0F766E?style=for-the-badge) ![MCP](https://img.shields.io/badge/MCP-1F2937?style=for-the-badge) |
 
 ---
 
